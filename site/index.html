@@ -11,6 +11,8 @@
   <meta property="og:url" content="https://rok-bar.github.io/oneul-hanjang/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="오늘한장">
+  <meta property="og:image" content="https://rok-bar.github.io/oneul-hanjang/og.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='3' width='20' height='26' rx='3' fill='%23fff' stroke='%231e5c47' stroke-width='2.4'/%3E%3Cpath d='M11 11h10M11 16h10M11 21h6' stroke='%231e5c47' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -24,18 +26,22 @@
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 11h10M11 16h10M11 21h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
       <span>오늘한장</span>
     </a>
+    <!-- nav:start -->
     <nav aria-label="주요 메뉴">
       <a href="#maker">만들기</a>
-      <a href="#use">쓰임새</a>
+      <a href="#kinds">활동지 종류</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
+    <!-- nav:end -->
   </header>
 
   <main id="top">
+    <!-- hero:start -->
     <section class="hero">
       <h1>어르신 인지활동지,<br>누를 때마다 새 문제로.</h1>
       <p>계산 · 낱말 · 미로 · 속담 · 시계 보기까지 13가지 활동지를 큰 글씨 A4로 바로 인쇄하세요. 정답지도 함께 나옵니다. 회원가입 없이 무료입니다.</p>
     </section>
+    <!-- hero:end -->
 
     <section class="maker" id="maker" aria-label="활동지 만들기">
       <form class="controls" onsubmit="return false">
@@ -88,7 +94,26 @@
       </div>
     </section>
 
+    <!-- info:start -->
     <section class="info" id="use">
+      <h2 id="kinds">활동지 종류</h2>
+      <p class="lede">흔히 ‘치매예방 활동지’, ‘어르신 인지활동지’로 찾는 자료 13가지입니다. 하나를 고르면 그 활동만 바로 만들 수 있습니다.</p>
+      <ul class="kinds">
+        <li><a href="calc/"><strong>덧셈 · 뺄셈</strong><span>한 자리 계산부터 구구단까지</span></a></li>
+        <li><a href="number-sequence/"><strong>빠진 숫자 채우기</strong><span>규칙을 찾아 빈칸 채우기</span></a></li>
+        <li><a href="money/"><strong>돈 세기</strong><span>동전과 지폐 합계 구하기</span></a></li>
+        <li><a href="word-search/"><strong>낱말 찾기</strong><span>글자판에서 낱말 찾아 묶기</span></a></li>
+        <li><a href="chosung-quiz/"><strong>초성 퀴즈</strong><span>초성을 보고 낱말 맞히기</span></a></li>
+        <li><a href="proverb/"><strong>속담 완성</strong><span>빈칸을 채워 속담 완성하기</span></a></li>
+        <li><a href="find-different/"><strong>다른 글자 찾기</strong><span>줄마다 숨은 다른 글자 찾기</span></a></li>
+        <li><a href="maze/"><strong>미로 찾기</strong><span>출발에서 도착까지 길 찾기</span></a></li>
+        <li><a href="sudoku/"><strong>숫자 퍼즐</strong><span>쉬운 4칸 · 6칸 스도쿠</span></a></li>
+        <li><a href="calendar/"><strong>오늘 날짜 · 달력</strong><span>날짜 쓰고 달력 빈칸 채우기</span></a></li>
+        <li><a href="clock/"><strong>시계 보기</strong><span>몇 시 몇 분인지 읽기</span></a></li>
+        <li><a href="copy-drawing/"><strong>따라 그리기</strong><span>점판에 같은 모양 그리기</span></a></li>
+        <li><a href="coloring/"><strong>색칠하기</strong><span>매번 새로운 만다라 무늬</span></a></li>
+      </ul>
+
       <h2>이런 곳에서 씁니다</h2>
       <ul class="cards">
         <li><h3>주야간보호센터 · 요양원</h3><p>매일 돌아오는 인지 프로그램 시간, 같은 활동지를 되풀이하지 않고 어르신 수준에 맞춰 바로 뽑습니다.</p></li>
@@ -118,6 +143,7 @@
         <details><summary>치매 예방 효과가 있나요?</summary><p>오늘한장은 여가와 인지 자극 활동을 돕는 자료이며, 질병의 예방 · 진단 · 치료 효과를 보장하지 않습니다. 어르신 상태에 관한 판단은 의료진과 상의해 주세요.</p></details>
       </div>
     </section>
+    <!-- info:end -->
   </main>
 
   <footer class="site-foot">

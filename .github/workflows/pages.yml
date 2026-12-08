@@ -1,6 +1,6 @@
 name: 사이트 배포
 
-# main 에 올라오면 생성기를 검증한 뒤 site/ 폴더를 GitHub Pages 로 내보낸다.
+# main 에 올라오면 생성기를 검증하고 안내 페이지를 만든 뒤 site/ 폴더를 GitHub Pages 로 내보낸다.
 on:
   push:
     branches: [main]
@@ -25,6 +25,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: 생성기 검증 (실패하면 배포하지 않는다)
         run: node tests/fuzz.js 200
+      - name: 활동별 안내 페이지와 사이트맵 만들기
+        run: node tools/build-pages.js
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
