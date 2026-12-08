@@ -1,0 +1,33 @@
+name: 사이트 배포
+
+# main 에 올라오면 생성기를 검증한 뒤 site/ 폴더를 GitHub Pages 로 내보낸다.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: 생성기 검증 (실패하면 배포하지 않는다)
+        run: node tests/fuzz.js 200
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5
