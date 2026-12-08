@@ -1,2 +1,7 @@
 # 로컬 미리보기 설정은 공개 저장소에 올리지 않는다
 .claude/
+
+# 배포 때마다 tools/build-pages.js 가 새로 만드는 파일
+site/*/
+!site/js/
+site/sitemap.xml

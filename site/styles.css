@@ -109,6 +109,20 @@ legend { padding: 0; margin-bottom: 12px; font-size: 19px; font-weight: 800; dis
 .site-foot { border-top: 1px solid var(--line); padding: 28px; text-align: center; color: var(--muted); font-size: 15px; }
 .site-foot strong { color: var(--ink); }
 
+.lede { color: var(--muted); max-width: 44em; margin: -6px 0 18px; }
+.kinds { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.kinds a { display: block; height: 100%; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; }
+.kinds a:hover { border-color: var(--accent); background: var(--accent-soft); }
+.kinds strong { display: block; font-size: 18px; color: var(--accent-dark); }
+.kinds span { display: block; font-size: 15px; color: var(--muted); line-height: 1.45; }
+.crumbs { font-size: 15px; font-weight: 600; color: var(--muted); margin-bottom: 10px; }
+.crumbs a { color: var(--accent-dark); }
+.guide h2 { margin-top: 40px; }
+.guide p { max-width: 44em; }
+.guide ul.plain { margin: 0; padding-left: 1.2em; max-width: 44em; }
+.guide ul.plain li { margin: 6px 0; }
+.guide ul.plain strong { color: var(--accent-dark); }
+
 @media (max-width: 900px) {
   .maker { grid-template-columns: 1fr; padding-inline: 16px; }
   .controls { position: static; max-height: none; }

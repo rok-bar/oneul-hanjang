@@ -14,8 +14,10 @@
 
   // 주소로 바로 열기: ?acts=all | calc,maze  &level=0~2  &copies=1~5
   const params = new URLSearchParams(location.search);
-  if (params.has('acts')) {
-    const v = params.get('acts');
+  // 활동별 안내 페이지는 <section class="maker" data-acts="maze"> 로 기본 활동을 정한다.
+  const preset = params.get('acts') || document.querySelector('.maker').dataset.acts;
+  if (preset) {
+    const v = preset;
     const ids = v === 'all' ? activities.map(a => a.id) : v.split(',').filter(id => activities.some(a => a.id === id));
     if (ids.length) state.selected = new Set(ids);
   }
